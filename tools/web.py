@@ -98,7 +98,10 @@ def serve(engine, host, port, web_dir, phone=None, https_port=None, tls=None, ca
             for name, value in (headers or {}).items():
                 self.send_header(name, value)
             self.end_headers()
-            self.wfile.write(body)
+            try:
+                self.wfile.write(body)
+            except ConnectionError:
+                pass  # Seite neu geladen/geschlossen, bevor die Antwort raus war - harmlos
 
         def log_message(self, *args):
             pass
