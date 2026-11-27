@@ -95,7 +95,8 @@ Knopf „Party“ in der Oberfläche oder `{"mode": "party"}` an die API. Zurüc
 
 `tools/party.py` hört die Musik per WASAPI-Loopback mit, nur solange der Modus an ist. Daraus erkennt es Bass, Kicks und Tempo und malt auf die ganze Monitorwand als eine Fläche: Jede LED sitzt an ihrer echten Position, Effekte laufen über Monitorgrenzen hinweg.
 
-- **Zehn Muster:** Laserfächer, Druckwelle, Scanner-Balken, Equalizer, Lauflicht, Pingpong, Monitor-Hopping, Kometen, Balken aus der Mitte und Lichtregen. Je zwei bilden eine Szene, pro Song und alle 32 Beats gibt es eine neue, weich überblendet.
+- **Muster je Abschnitt des Songs:** Erkannt werden „ruhig“ (Intro, Breakdown), „Aufbau“ (Snare-Wirbel, steigende Höhen), „Drop“ (der Kick kommt nach Ruhe oder Aufbau zurück) und „Groove“. Ruhig: Farbwolken, Sterne, Welle pro Takt. Aufbau: Riser von unten, Balken, die sich immer schneller zur Mitte ziehen, Snare-Blitze. Groove und Drop: Laserfächer, Druckwelle, Ring zur Mitte, Scanner-Balken, Equalizer, Lauflicht, Pingpong, Monitor-Hopping, Kometen, Balken aus der Mitte und Lichtregen.
+- **Abwechslung im Takt:** Je zwei Muster bilden eine Szene, gemischt wie Karten: Alle kommen dran, bevor sich etwas wiederholt. Neue Szenen gibt es auf dem Kick, alle 16 Beats im Drop und alle 32 im Groove, gezählt ab dem Drop. Der Drop selbst schneidet hart auf dem Kick um. Kicks erkennt das Programm am Bass, Snares, Claps und Hi-Hats über Spectral Flux. Das Tempo wird auf 85 bis 170 BPM gefaltet, damit Off-Beats es nicht verdoppeln.
 - **Die Stärke folgt dem Song:** Volle Party gibt es nur, wenn es laut ist und die Kicks regelmäßig im Takt kommen. Breaks und melodische Teile blenden auf ruhiges Farbatmen zurück. Kommt der Kick zurück, ist die Party sofort wieder da.
 - **Farben:** pro Song eine Farbrichtung (Hauptfarbe und Nachbarton), weiche Wechsel, keine harten bunten Blitze. Ein anderes Programm kann sie vorgeben, z. B. aus dem Album-Cover (siehe API).
 
