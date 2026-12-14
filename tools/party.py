@@ -37,6 +37,9 @@ SONG_BREAK = 1.2       # s Stille = neuer Song (ohne Spotify: neue Farbfamilie)
 BEAT_GAP = 0.23        # s - schneller als ~260 BPM gibt es keine Beats
 BEAT_FACTOR = 1.25     # Bass muss so viel ueber dem Schnitt der letzten ~0,8 s liegen (an echter Musik abgestimmt)
 SILENCE = 0.6          # s ohne Audio = Pause
+# Stand 12/2026: HIT_FACTOR und die Schwellen in PartyEffect._update_section (Aufbau, Drop) sind nur an einem
+# kuenstlichen Test-Song abgestimmt (Intro/Aufbau/Drop/Groove/Break, 128 BPM) - an echter Musik noch nachpruefen.
+# Mitlesen ohne Licht-Test: GET /api/state -> party.section (ruhig/aufbau/drop/groove) und party.scene.
 HIT_FACTOR = 1.8       # Flux muss so viel ueber dem Ueblichen liegen, damit es als Einsatz (Snare/Clap/Hat) zaehlt
 
 
